@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Honeycomb Heroes – Stafford's Local Honey</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav-bar">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-hex">&#x2B22;</span> Honeycomb Heroes
+    </a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#products">Our Honey</a>
+      <a href="#process">How We Do It</a>
+      <a href="#contact" class="btn-nav">Get In Touch</a>
+    </nav>
+    <button class="burger" aria-label="Toggle menu">&#9776;</button>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#products" onclick="closeMobile()">Our Honey</a>
+    <a href="#process" onclick="closeMobile()">How We Do It</a>
+    <a href="#contact" onclick="closeMobile()">Get In Touch</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hex-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Stafford's Home-Grown Beekeeper</p>
+      <h1>Pure Honey,<br /><span class="gold">Straight from<br />the Hive</span></h1>
+      <p class="hero-sub">Lovingly tended by local beekeepers right here in Stafford, our raw honey is harvested with care so every jar holds the full flavour of the Staffordshire countryside.</p>
+      <div class="hero-cta">
+        <a href="#products" class="btn-primary">Shop Our Honey</a>
+        <a href="#about" class="btn-ghost">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="honey-jar">
+        <div class="jar-body">
+          <div class="honey-fill"></div>
+          <div class="jar-shine"></div>
+        </div>
+        <div class="jar-lid"></div>
+        <div class="jar-label">
+          <span class="label-hex">&#x2B22;</span>
+          <span>Raw Honey</span>
+        </div>
+      </div>
+      <div class="floating-bee bee1">&#x1F41D;</div>
+      <div class="floating-bee bee2">&#x1F41D;</div>
+      <div class="floating-bee bee3">&#x1F41D;</div>
+    </div>
+  </section>
+
+  <!-- STATS STRIP -->
+  <section class="stats-strip">
+    <div class="stat">
+      <span class="stat-num">12+</span>
+      <span class="stat-label">Active Hives</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">100%</span>
+      <span class="stat-label">Raw &amp; Unfiltered</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">Local</span>
+      <span class="stat-label">Stafford Countryside</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">Bee-kind</span>
+      <span class="stat-label">Ethical Beekeeping</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container two-col">
+      <div class="about-text">
+        <p class="section-eyebrow">Our Story</p>
+        <h2>Born in Stafford,<br />Built on a Love<br />of Bees</h2>
+        <p>Honeycomb Heroes started in a back garden in Stafford with one hive and a simple belief: local honey tastes better and does more good. Today our small team of passionate beekeepers tends a dozen hives dotted across the Staffordshire countryside.</p>
+        <p>Every jar you buy directly supports local bee populations, wildflower habitats, and the wider Stafford community. We never over-harvest — the bees always come first.</p>
+        <a href="#contact" class="btn-primary">Say Hello</a>
+      </div>
+      <div class="about-image">
+        <div class="honeycomb-grid">
+          <div class="hc h1"></div>
+          <div class="hc h2"></div>
+          <div class="hc h3"></div>
+          <div class="hc h4"></div>
+          <div class="hc h5"></div>
+          <div class="hc h6"></div>
+          <div class="hc h7"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+    <div class="container">
+      <p class="section-eyebrow center">Our Honey</p>
+      <h2 class="center">Something for<br />Every Taste</h2>
+      <div class="product-grid">
+
+        <div class="product-card">
+          <div class="product-icon" style="background:#F5A623;">&#x1F36F;</div>
+          <h3>Wildflower Honey</h3>
+          <p>A complex, floral blend gathered from the meadows and hedgerows surrounding Stafford. Light amber with a delicate sweetness.</p>
+          <div class="product-footer">
+            <span class="price">From £6.50</span>
+            <a href="#contact" class="btn-small">Order</a>
+          </div>
+        </div>
+
+        <div class="product-card featured">
+          <div class="badge">Best Seller</div>
+          <div class="product-icon" style="background:#E8891D;">&#x1FAD7;</div>
+          <h3>Creamed Honey</h3>
+          <p>Slow-churned to a silky, spreadable texture. Our most popular variety — perfect on toast, crumpets, or straight off the spoon.</p>
+          <div class="product-footer">
+            <span class="price">From £7.50</span>
+            <a href="#contact" class="btn-small">Order</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-icon" style="background:#C47A1B;">&#x1F33C;</div>
+          <h3>Heather Honey</h3>
+          <p>Harvested from heather moorland at the edge of the Peak District. Bold, earthy, and rich — a Staffordshire speciality.</p>
+          <div class="product-footer">
+            <span class="price">From £9.00</span>
+            <a href="#contact" class="btn-small">Order</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-icon" style="background:#F5A623;">&#x1F35E;</div>
+          <h3>Honey &amp; Comb</h3>
+          <p>Pure honeycomb cut straight from the frame. Chew it, melt it, or lay it on a cheese board — the most natural form of honey there is.</p>
+          <div class="product-footer">
+            <span class="price">From £8.00</span>
+            <a href="#contact" class="btn-small">Order</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-icon" style="background:#E8891D;">&#x1F381;</div>
+          <h3>Gift Sets</h3>
+          <p>A curated selection of our finest honeys presented in a beautiful box — ideal as a gift for friends, family, or colleagues.</p>
+          <div class="product-footer">
+            <span class="price">From £18.00</span>
+            <a href="#contact" class="btn-small">Order</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-icon" style="background:#C47A1B;">&#x1F56F;&#xFE0F;</div>
+          <h3>Beeswax Products</h3>
+          <p>Handmade candles and wood polish crafted from our own beeswax. A sustainable by-product of our hives, nothing goes to waste.</p>
+          <div class="product-footer">
+            <span class="price">From £5.00</span>
+            <a href="#contact" class="btn-small">Order</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <div class="container">
+      <p class="section-eyebrow center">How We Do It</p>
+      <h2 class="center">From Hive to Jar,<br />the Honest Way</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3>Tend the Hives</h3>
+          <p>We check on our bees weekly throughout the season, monitoring hive health, managing space, and ensuring our colonies thrive.</p>
+        </div>
+        <div class="step-arrow">&#10142;</div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3>Harvest with Care</h3>
+          <p>We only take surplus honey — always leaving plenty for the colony. Frames are uncapped by hand and spun in a traditional extractor.</p>
+        </div>
+        <div class="step-arrow">&#10142;</div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3>Raw &amp; Unfiltered</h3>
+          <p>We coarsely strain to remove wax but never heat or fine-filter, preserving all the natural enzymes, pollen, and flavour.</p>
+        </div>
+        <div class="step-arrow">&#10142;</div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <h3>Jar &amp; Deliver</h3>
+          <p>Hand-poured into glass jars and labelled right here in Stafford. Delivered to your door or available at local markets.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <p class="section-eyebrow center">What People Say</p>
+      <div class="testimonial-grid">
+        <div class="testimonial">
+          <p class="quote">"Genuinely the best honey I've ever tasted. You can really tell it's local — the wildflower variety is extraordinary."</p>
+          <p class="author">— Sarah M., Stafford</p>
+        </div>
+        <div class="testimonial">
+          <p class="quote">"Ordered a gift set for my mum and she absolutely loved it. Beautifully packaged and the creamed honey is incredible on toast."</p>
+          <p class="author">— James T., Stone</p>
+        </div>
+        <div class="testimonial">
+          <p class="quote">"Amazing to have such a passionate local beekeeper. I can taste the difference compared to supermarket honey every single time."</p>
+          <p class="author">— Rachel B., Stafford</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container two-col contact-layout">
+      <div class="contact-info">
+        <p class="section-eyebrow">Get In Touch</p>
+        <h2>Order, Ask a Question,<br />or Just Say Hi</h2>
+        <p>We're a small local team and we love hearing from our customers. Whether you want to place an order, ask about our bees, or find out where to buy us locally — drop us a message.</p>
+        <ul class="contact-details">
+          <li>
+            <span class="contact-icon">&#128205;</span>
+            <span>Stafford, Staffordshire, ST16</span>
+          </li>
+          <li>
+            <span class="contact-icon">&#128222;</span>
+            <span>07700 900 123</span>
+          </li>
+          <li>
+            <span class="contact-icon">&#128140;</span>
+            <span>hello@honeycomhheroes.co.uk</span>
+          </li>
+        </ul>
+      </div>
+      <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">What's it about?</label>
+          <select id="subject" name="subject">
+            <option value="">Select an option</option>
+            <option value="order">Place an order</option>
+            <option value="gift">Gift sets &amp; bulk orders</option>
+            <option value="market">Find us at a market</option>
+            <option value="bees">Ask about our bees</option>
+            <option value="other">Something else</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us what you need..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary full-width">Send Message</button>
+        <p class="form-success" id="formSuccess">Thanks! We'll be in touch soon.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#hero" class="nav-logo footer-logo">
+        <span class="logo-hex">&#x2B22;</span> Honeycomb Heroes
+      </a>
+      <p class="footer-tagline">Stafford's local beekeepers. Ethical, raw, and delicious.</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#products">Our Honey</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Honeycomb Heroes, Stafford. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
